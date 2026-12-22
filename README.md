@@ -1,22 +1,46 @@
-### Hi there! 👋  
+### Hi there! 👋 I'm Matthieu Caron
 
-I'm **Matthieu**, a **Frontend Developer** with 5+ years of experience.
+**Monetization & Growth Engineer** building payment and subscription systems, acquisition funnels and checkout experiences for consumer apps.
 
-**Tech Stack:**  
-- **Frontend:** React, TypeScript, Next JS, React Query
-- **Styling:** TailwindCSS, Panda CSS, (S)CSS Modules, Emotion
-- **Tooling & Other:** Git, Agile, Headless CMS
+Currently working at Luni, where I work across a portfolio of subscription-based apps, with a focus on backend payment infrastructure and web-to-app growth funnels.
 
-**What I Do:**  
-- Build scalable and responsive web applications  
-- Design and maintain Design System for consistency and efficiency  
-- Collaborate with product, design, marketing and dev teams
-- Optimize performance and SEO for web projects
-- Design and develop mobile funnels (Web-to-App and Web-to-Web funnels)
+#### What I work on
 
-**Let's Connect:**  
-- [Portfolio](https://matthieucaron.fr/)
-- [LinkedIn](https://www.linkedin.com/in/matthieu-caron/)
+- **Payments & Subscriptions:** Payment integrations, subscription lifecycles, webhooks and entitlements.
+- **Backend Engineering:** API integrations, event processing, server-side tracking and system reliability.
+- **Growth Engineering:** Web-to-app funnels, checkout experiences, upsells and A/B testing.
+- **Product Engineering:** Building technical solutions with a strong understanding of user journeys and business goals.
 
+#### Tech Stack
 
-Check out my repositories and feel free to reach out!  
+**Languages & Frontend**
+- TypeScript, JavaScript
+- React, Next.js
+- HTML, CSS, Tailwind CSS
+
+**Payments & Growth**
+- Stripe, Paddle
+- Apple Pay, PayPal
+- Meta Conversions API
+- Amplitude
+
+**Tools & Workflow**
+- Git, GitHub
+- REST APIs
+- Webhooks
+- Analytics & experimentation
+
+#### What I'm interested in
+
+- Payment and subscription architecture
+- Building reliable monetization infrastructure
+- Checkout optimization and conversion
+- Event-driven systems and API integrations
+- The intersection of engineering, product and business
+
+#### Let's connect
+
+- 🌐 [Portfolio](https://matthieucaron.fr/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/matthieu-caron/)
+
+Feel free to explore my repositories and get in touch!
