@@ -1,4 +1,4 @@
-### Hi there! 👋 I'm Matthieu Caron
+### Hi there! 👋 I'm Matthieu
 
 **Monetization & Growth Engineer** building payment and subscription systems, acquisition funnels and checkout experiences for consumer apps.
 
